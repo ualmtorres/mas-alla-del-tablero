@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Votes for Women · Más allá del tablero</title>
-  <meta name="description" content="Reseñas históricas de las cartas del juego de mesa Votes for Women (Fort Circle Games, 2022).">
+  <meta name="description" content="Votes for Women (Fort Circle Games, 2022): presentación del juego, guía del jugador paso a paso y reseñas históricas de sus cartas.">
   <link rel="stylesheet" href="../assets/app.css">
   <style>
     /* Paleta propia de este juego (sobrescribe las variables comunes) */
@@ -20,16 +20,20 @@
       subtitulo: "El movimiento sufragista estadounidense, 1848–1920",
       ficha: "Juego de Tory Brown · Fort Circle Games, 2022",
       inicio: "../",
+      tituloPrincipal: "es",   // títulos de la edición en español; el original, debajo
       eras: {
         inicio:   { nombre: "Carta de inicio", orden: 0 },
-        temprana: { nombre: "Era temprana",    orden: 1 },
+        temprana: { nombre: "Era inicial",     orden: 1 },
         media:    { nombre: "Era media",       orden: 2 },
         tardia:   { nombre: "Era tardía",      orden: 3 }
       },
       aviso: "Proyecto independiente sin relación con Fort Circle Games. Los títulos de las cartas pertenecen al juego; las reseñas son textos propios y las imágenes proceden de colecciones en dominio público."
     };
   </script>
-  <!-- Un archivo por mazo. Para añadir el mazo sufragista: data/sufragistas.js -->
+  <!-- Páginas de texto: presentación del juego y guía del jugador -->
+  <script src="data/paginas.js"></script>
+  <!-- Un archivo por mazo -->
+  <script src="data/sufragistas.js"></script>
   <script src="data/oposicion.js"></script>
   <!-- Opcional: imágenes resueltas de antemano con tools/fetch-images.mjs -->
   <script src="data/imagenes.js"></script>

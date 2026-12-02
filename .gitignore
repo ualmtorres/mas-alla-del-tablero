@@ -1,2 +1,5 @@
 .DS_Store
 node_modules/
+
+# Documentos de trabajo (fuente de contenidos; incluyen fotos de cartas con arte de la editorial)
+**/material-de-trabajo/

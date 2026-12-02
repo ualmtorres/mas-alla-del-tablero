@@ -91,6 +91,11 @@ const save = () => writeFile(outFile,
   "// Generado por tools/fetch-images.mjs el " + new Date().toISOString().slice(0, 10) + ". Puedes editarlo a mano.\n" +
   "window.IMAGES_CACHE = " + JSON.stringify(cache, null, 1) + ";\n");
 
+// quitar de la caché los artículos que ya no usa ninguna carta
+const unused = Object.keys(cache).filter(t => !titles.includes(t));
+unused.forEach(t => delete cache[t]);
+if (unused.length) { console.log(`Quitados de la caché (ya no se usan): ${unused.join(", ")}`); await save(); }
+
 const pending = titles.filter(t => !(t in cache));
 console.log(`${titles.length} artículos; ${titles.length - pending.length} ya en caché; ${pending.length} por consultar.\n`);
 
