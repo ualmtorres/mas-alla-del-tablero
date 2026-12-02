@@ -595,7 +595,7 @@
           imagenes: "https://www.google.com/search?tbm=isch&q=Elecciones+legislativas+estadounidenses+de+2018" }
       ],
       buscarImagenes: { historicas: "https://www.google.com/search?tbm=isch&q=Elecciones+de+medio+mandato+de+1918+suffrage" },
-      wiki: ["1918 United States elections"],
+      wiki: ["1918 United States elections", "National Woman's Party", "John W. Weeks"],
       fuentes: [{ texto: "Wikipedia: 1918 United States elections", url: "https://en.wikipedia.org/wiki/1918_United_States_elections" }]
     },
     {

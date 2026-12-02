@@ -5,12 +5,9 @@ Prioridad: **A** alta · **B** media · **C** baja.
 
 ## Votes for Women
 
-- [ ] **A** Manolo: ejecutar `tools/fetch-images.mjs` para traer las imágenes del mazo sufragista (~50 artículos nuevos) y corregir los que salgan como no encontrados.
-- [ ] **B** Títulos originales en inglés del mazo sufragista: solo hay 6 confirmados (Seneca Falls Convention, Fifteenth Amendment, The Union Signal, Debate Us, You Cowards!, Miss Febb Wins the Last Vote y Voter Registration). Conseguir la lista oficial (Rally the Troops `tools/suffragist_cards.md` o una edición inglesa) y rellenar `titulo`. Los `id` actuales (en español) **no** se cambian.
+- [ ] **C** Títulos originales en inglés del mazo sufragista: no hay fuente disponible (Manolo no los tiene y la lista de Rally the Troops no es accesible). Se mantienen solo en español; hay 6 confirmados. Si aparece la lista (edición inglesa, BGG, Rally the Troops), rellenar `titulo` sin cambiar los `id`.
 - [ ] **C** Mazo sufragista: algunos referentes no son posteriores a 1960 (Pardo Bazán, Arenal, Mill, Luxemburgo, Russell). Es una decisión de Manolo («referentes españoles y europeos»); revisar si se mantiene el criterio.
-- [ ] **A** Manolo: volver a ejecutar `tools/fetch-images.mjs` para traer las imágenes del nuevo artículo `Annie Riley Hale` (*The Eden Sphinx*).
-- [ ] **B** *Cheers to "No on Suffrage"*: el referente original («polémica de Arias Cañete sobre el vino», 2014) no se pudo verificar; ahora tiene un título genérico. Buscar un caso concreto y verificable.
-- [ ] **B** *Senator Henry Cabot Lodge*: la actualización (Merkel, 2017) se pensó para un Lodge que cambiaba de postura, pero no la cambió. Se ha reescrito como contraste; valorar si conviene otro referente.
+- [ ] **A** Manolo: ejecutar otra vez `tools/fetch-images.mjs` (solo consulta lo nuevo) para dar imágenes a *Elecciones de medio mandato de 1918* y *American Constitutional League*, las dos únicas cartas que se quedaron sin ninguna.
 - [ ] **C** *"Unwarranted, Unnecessary & Dangerous Interference"*: identificar el origen exacto de la cita.
 - [ ] **B** Contrastar las 26 cartas `contexto` con el texto histórico impreso en cada carta y pasarlas a `verificada` cuando proceda.
 - [ ] **B** Guía del jugador: confirmar en el reglamento físico el tipo de dado de *Campaigning* y *Lobbying* y la colocación inicial de Campaigners; añadirlos a la guía.
@@ -36,6 +33,8 @@ Prioridad: **A** alta · **B** media · **C** baja.
 - [x] 2026-12-02 `fetch-images.mjs` limpia de la caché los artículos que ya no se usan.
 - [x] 2026-12-02 Oposición: ampliación histórica y actualización en las 52 cartas (material de Manolo, verificado y corregido); títulos de la edición en español; *The Eden Sphinx* identificada (Annie Riley Hale, 1916).
 - [x] 2026-12-02 Manolo confirma los `titulo_es` de la edición en español. `material-de-trabajo/` queda fuera del repositorio (`.gitignore`).
+- [x] 2026-12-02 Nuevas actualizaciones verificadas: *Cheers to "No on Suffrage"* → sociedades gastronómicas vascas (informe de 2010); *Senator Henry Cabot Lodge* → Jesse Helms y el día de Martin Luther King (1983).
+- [x] 2026-12-02 Imágenes congeladas para los dos mazos (99 artículos). Skills movidas a `.claude/skills/`.
 - [x] 2026-12-02 Mazo sufragista: 52 cartas con ampliación y actualización (una o dos por carta), verificado.
 - [x] 2026-12-02 Índice de mazos (`#/cartas`) y página por mazo (`#/cartas/<mazo>/<orden>`); títulos en español como principales.
 - [x] 2026-12-02 Archivos de trabajo para la IA: CLAUDE.md, lecciones, backlog y skills.
